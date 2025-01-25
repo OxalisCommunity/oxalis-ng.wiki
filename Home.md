@@ -12,7 +12,7 @@ The goals of Oxalis Community:
 - Support innovative Peppol-based services that promotes the goal of harmonized and interoperable processes.
 
 ## Oxalis-NG
-Oxalis-NG is latest avatar of Oxalis. Oxalis-NG can be used either as a complete standalone Peppol solution or can be integrated as API component with your backend solution. Oxalis comes with a basic command line tool - standalone component (`oxalis-ng-standalone`) for sending messages. Oxalis also persists inbound messages to the filesystem Out of the box. Persistence have been modularized so you can provide your own implementation if you need to send inbound messages to a message queue, a workflow engine, a document archive or others.
+Oxalis-NG is latest avatar of Oxalis. Oxalis-NG can be used either as a complete standalone Peppol solution or can be integrated as API component with your backend solution. Oxalis comes with command line standalone component (`oxalis-ng-standalone`) for sending messages. Oxalis also persists inbound messages to the filesystem Out of the box. Persistence have been modularized so you can provide your own implementation if you need to send inbound messages to a message queue, a workflow engine, a document archive or others.
 
 Binary distribution is available both at [Maven Central](https://repo1.maven.org/maven2/network/oxalis/) and 
 [GitHub](https://github.com/OxalisCommunity/oxalis-ng/releases). 
