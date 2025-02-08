@@ -14,9 +14,4 @@
 * [Peppol Reporting](https://github.com/OxalisCommunity/oxalis-ng/wiki/Peppol-Reporting)
 * [Known Limitation and Strategic decision](https://github.com/OxalisCommunity/oxalis-ng/wiki/Known-Limitation-and-Strategic-decision)
 * [Governance of Oxalis](https://github.com/OxalisCommunity/oxalis-ng/wiki/Governance-of-Oxalis)
-
-
-
-
-
-
+* [License & COPYRIGHT](https://github.com/OxalisCommunity/oxalis-ng/wiki/License-&-COPYRIGHT)
