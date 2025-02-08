@@ -1,17 +1,17 @@
 ***
 
 > ## Table of Contents
-> **[Configurations introduced in Oxalis-NG 1.x.x](#Configurations-introduced-in-Oxalis-NG-1.x.x)**<br>
-> **[Configurations introduced in Oxalis 7.x.x](#Configurations-introduced-in-Oxalis-7.x.x)**<br>
-> **[Configurations introduced in Oxalis 5.x.x](#Configurations-introduced-in-Oxalis-5.x.x)**<br>
-> **[Configurations introduced in Oxalis 4.x.x](#Configurations-introduced-in-Oxalis-4.x.x)**<br>
+> **[Configurations introduced in Oxalis-NG 1](#Configurations-introduced-in-Oxalis-NG-1)**<br>
+> **[Configurations introduced in Oxalis 7](#Configurations-introduced-in-Oxalis-7)**<br>
+> **[Configurations introduced in Oxalis 5](#Configurations-introduced-in-Oxalis-5)**<br>
+> **[Configurations introduced in Oxalis 4](#Configurations-introduced-in-Oxalis-4)**<br>
 > **[Proxy Configuration](#Proxy-Configuration)**<br>
 > **[Legacy Configuration](#Legacy-Configuration)**<br>
 
 
 ***
 
-## Configurations introduced in Oxalis-NG 1.x.x
+## Configurations introduced in Oxalis-NG 1
 ```
 access.point.isReceiverCheckEnabled=false
 my.access.point.url="http://api.example.com/oxalis-ng/as4"
@@ -19,7 +19,7 @@ access.point.name="YOUR_AP_NAME_HERE"
 access.point.logo="YOUR_AP_LOGO_HTTPS_URL_HERE"
 ```
 
-## Configurations introduced in Oxalis 7.x.x
+## Configurations introduced in Oxalis 7
 ```
 lookup.locator.busdox.timeout=30
 lookup.locator.busdox.maxRetries=3
@@ -29,7 +29,7 @@ lookup.locator.bdxl.maxRetries=2
 lookup.locator.bdxl.enablePublicDNS = false
 ```
 
-## Configurations introduced in Oxalis 5.x.x
+## Configurations introduced in Oxalis 5
 ```
 oxalis.http.pool.validate_after_inactivity = 1000
 oxalis.http.pool.time_to_live = 30
@@ -41,7 +41,7 @@ lookup.locator.class=network.oxalis.vefa.peppol.lookup.locator.BusdoxLocator
 ```
 
 
-## Configurations introduced in Oxalis 4.x.x
+## Configurations introduced in Oxalis 4
 ```
 oxalis.path.inbound = "C:/OXALIS_HOME/inbound-files/"
 oxalis.logging.config = logback.xml
