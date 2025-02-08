@@ -3,3 +3,5 @@
 * [Home](https://github.com/OxalisCommunity/oxalis-ng/wiki)
 * [Basic Oxalis‐NG components](https://github.com/OxalisCommunity/oxalis-ng/wiki/Basic-Oxalis%E2%80%90NG-components)
 * [Oxalis‐NG Installation](https://github.com/OxalisCommunity/oxalis-ng/wiki/Oxalis%E2%80%90NG-Installation)
+  * [Detailed Oxalis‐NG Installation Guide](https://github.com/OxalisCommunity/oxalis-ng/wiki/Detailed-Oxalis%E2%80%90NG-Installation-Guide)
+    * [Get and Configure Peppol AP Certificate](https://github.com/OxalisCommunity/oxalis-ng/wiki/Get-and-Configure-Peppol-AP-Certificate)
