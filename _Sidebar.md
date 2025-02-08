@@ -9,6 +9,8 @@
 * [Customizing Oxalis and Extension Points](https://github.com/OxalisCommunity/oxalis-ng/wiki/Customizing-Oxalis-and-Extension-Points)
 * [Oxalis-NG Development](https://github.com/OxalisCommunity/oxalis-ng/wiki/Oxalis%E2%80%90NG-Development)
 * [Troubleshooting and FAQs](https://github.com/OxalisCommunity/oxalis-ng/wiki/Troubleshooting-and-FAQs)
+* [Best Practices](https://github.com/OxalisCommunity/oxalis-ng/wiki/Best-Practices)
+
 
 
 
