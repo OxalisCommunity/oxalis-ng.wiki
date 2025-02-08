@@ -37,8 +37,8 @@ When running the following commands you should expect output similar to the one 
 
 1. Install Tomcat and configure it for SSL on port 443 or make sure you terminate SSL in front of Tomcat on port 443 (using nginx or similar). Please, do not change this port. Most other access points need to communicate with you and their operations department usually don't like opening non-standard ports. **CAUTION: Do not use your Peppol AP certificate as an SSL certificate**
 2. Obtain latest Oxalis-NG binary artifacts either by:
-   * Downloading the binary artifacts from [Maven Repo](https://repo1.maven.org/maven2/network/oxalis/oxalis-ng-distribution/) and unpack the distribution or
-   * Downloading from [GitHub Release](https://github.com/OxalisCommunity/oxalis-ng/releases)
+   * Downloading latest binary artifacts from [Maven Repo](https://repo1.maven.org/maven2/network/oxalis/oxalis-ng-distribution/) and unpack the distribution OR
+   * Downloading latest binary artifacts from [GitHub Release](https://github.com/OxalisCommunity/oxalis-ng/releases)
 3. Create an Oxalis home directory in which you place files that do not change between new releases of Oxalis. We recommend that you name the Oxalis home directory `.oxalis` in what is considered the home directory of the user running Oxalis
 4. Remember to set the `$OXALIS_HOME` environment variable referencing your Oxalis home directory in your shell startup script. Example:
        ```
@@ -67,7 +67,7 @@ When running the following commands you should expect output similar to the one 
    ```
    cp oxalis-dist/oxalis-ng-distribution/target/oxalis-ng-distribution-x.y.z/jee/oxalis-ng.war $CATALINA_HOME/apache-tomcat-10.1.33/webapps
    ```
-8. Start Tomcat, check the logs for any errors and make sure the [oxalis status page](http://localhost:8080/oxalis-ng/status) seems right (_the URL could be different based on your own setup_). Note: If you intend to terminate TLS in your Tomcat instance, the status pages reside at `https://localhost/oxalis-ng/status`
+8. Start Tomcat, check the logs for any errors and make sure the [oxalis status page](http://localhost:8080/oxalis-ng/status) seems right (_the URL could be different based on your own setup_). **Note**: If you intend to terminate TLS in your Tomcat instance, the status pages reside at `https://localhost/oxalis-ng/status`
 
 9. Attempt to send a sample invoice using below command to your local access point setup:
    ```
@@ -76,7 +76,7 @@ When running the following commands you should expect output similar to the one 
 
 ## Testing and verifying your installation  
 Testing and verification of your installation assume that you have performed above listed actions. 
-* You have obtained a Peppol Test AP Certificate. The running mode will be detected by Oxalis by validating your certificate.
+* You have obtained a Peppol Test AP Certificate. The running mode will be automatically detected by Oxalis-NG by validating your AP certificate.
 
 ### Sending a sample invoice to Remote access point
 This is how you send a sample invoice to remote test access point using the test SML (SMK):
