@@ -1,4 +1,4 @@
-## Oxalis-NG Installation
+## Oxalis‐NG Installation Guide
 
 * Make sure the latest version of Tomcat is installed. See [Detailed Oxalis-NG Installation Guide](https://github.com/OxalisCommunity/oxalis-ng/wiki/Detailed-Oxalis%E2%80%90NG-Installation-Guide) for additional details.
 * Make sure that Tomcat is up and running on SSL at localhost:443 (_unless you terminate SSL in front of Tomcat_)
