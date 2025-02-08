@@ -6,3 +6,5 @@
   * [Detailed Oxalis‐NG Installation Guide](https://github.com/OxalisCommunity/oxalis-ng/wiki/Detailed-Oxalis%E2%80%90NG-Installation-Guide)
     * [Get and Configure Peppol AP Certificate](https://github.com/OxalisCommunity/oxalis-ng/wiki/Get-and-Configure-Peppol-AP-Certificate)
 * [Oxalis‐NG Configuration Guide](https://github.com/OxalisCommunity/oxalis-ng/wiki/Oxalis%E2%80%90NG-Configuration-Guide)
+* [Customizing Oxalis and Extension Points](https://github.com/OxalisCommunity/oxalis-ng/wiki/Customizing-Oxalis-and-Extension-Points)
+
