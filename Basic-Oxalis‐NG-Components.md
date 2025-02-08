@@ -1,4 +1,4 @@
-## Oxalis-NG components
+## Oxalis-NG Components
 
 | Component            | Type | Description |
 |----------------------| ---- | ----------- |
