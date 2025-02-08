@@ -51,9 +51,9 @@ When running the following commands you should expect output similar to the one 
     oxalis.keystore {
         # Relative to OXALIS_HOME
         path=POP000XXX_Test_AP.p12
-        password = <SOME-PASSWORD>
+        password = "<SOME-PASSWORD>"
         key.alias = cert
-        key.password = <SOME-PASSWORD>
+        key.password = "<SOME-PASSWORD>"
     }
 
    # Configure logging configuration file 
