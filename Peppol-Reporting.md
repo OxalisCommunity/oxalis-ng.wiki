@@ -1,6 +1,25 @@
+***
+
+> ## Table of Contents
+> **[Business Message Envelope](#Business-Message-Envelope)**<br>
+> **[Reporting Specification](#Reporting-Specification)**<br>
+> **[Data Gathering or Collection](#Data-Gathering-or-Collection)**<br>
+> **[Data collection fields and columns](#Data-collection-fields-and-columns)**<br>
+> **[Sample Inbound reporting fields code snippet](#Sample-Inbound-reporting-fields-code-snippet)**<br>
+> **[Sample Outbound reporting fields code snippet](#Sample-Outbound-reporting-fields-code-snippet)**<br>
+> **[Data Preparation or Aggregation](#Data-Preparation-or-Aggregation)**<br>
+> **[Report Validation](#Report-Validation)**<br>
+> **[Data Transmission](#Data-Transmission)**<br>
+> **[Important checkpoints during transmission of reports](#Important-checkpoints-during-transmission-of-reports)**<br>
+> **[Monthly Reporting Period](#Monthly-Reporting-Period)**<br>
+> **[Special Considerations on data transmission](#Special-Considerations-on-data-transmission)**<br>
+> **[Reference](#Reference)**<br>
+
+***
+
 # Peppol Reporting
 
-## Business Message Envelope/SBDH
+## Business Message Envelope
 Peppol Business Message Envelope specification [SBDH v2.0.1](https://docs.peppol.eu/edelivery/envelope/Peppol-EDN-Business-Message-Envelope-2.0.1-2023-08-17.pdf) is basic building block or supporting specification of Peppol Reporting. This is used to pass C1 Country code from C2 to C3 via SBDH header (_StandardBusinessDocumentHeader/BusinessScope/Scope[Type=”COUNTRY_C1”]_). 
 Oxalis is supporting this specification since version Oxalis 6.1.1/Oxalis-AS4 6.1.1
 
@@ -15,13 +34,13 @@ To support Peppol Reporting, Peppol AP/SP need to perform following activities:
 * Data Transmission
 
 ## Data Gathering or Collection
-Input required to implement peppol reporting i.e., “data gathering/collection” is available either in SBDH header or AS4 transmission message except C4 country code. AP service provider must store all relevant information of Peppol incoming and outgoing messages. Historically AP service providers  developed their own way to store transaction data which they used to report transactions to Peppol Authority. Originally Oxalis did provided support for storing Transaction statistics, but it was later moved to legacy component and _no longer_ maintained.  
+Input required to implement peppol reporting i.e., “data gathering/collection” is available either in SBDH header or AS4 transmission message except C4 country code. AP service provider must store all relevant information of Peppol incoming and outgoing messages. Historically AP service providers developed their own way to store transaction data which they used to report transactions to Peppol Authority. Originally Oxalis did provided support for storing Transaction statistics, but it was later moved to legacy component and _no longer_ maintained.  
  
 For data collection, AP service provider need data storage so that this data can be used for data aggregation during report generation process. Best way to store data is to store it in some relational or NoSQL database. There are plenty of options here: Oracle, MS SQL Server, MySQL, H2 database, MongoDB etc… 
 
 AP service provider can capture data from SBDH & AS4 message transmission by creating Oxalis plugin and store required information in the database of choice.
 
-### Data collection fields/column
+### Data collection fields and columns
 1. “**ExchangeTime**”:  Message exchange time in UTC, precision up to second – Available in AS4 Transmission message “_eb:UserMessage/eb:MessageInfo/eb:Timestamp_” – Column/Field used in both TSR, EUSR
 1. “**Direction**”: Direction of exchange (incoming or outgoing) – Column/Field used in both TSR, EUSR
 1. “**C2SeatID**”: Peppol Seat ID of C2 – “For outgoing (sending), C2SeatID can be extracted from the CN of the Peppol Service Provider certificate used for signing the AS4 message and for incoming (receiving), C2SeatID can be deduced from the Peppol signing certificate that is part of the received AS4 message (X.509 Certificate Subject CN value)” – Column/Field used in TSR only
@@ -32,6 +51,7 @@ AP service provider can capture data from SBDH & AS4 message transmission by cre
 1. “**C1Country**”: The Country code of Sender End User –  ”Available in SBDH header _StandardBusinessDocumentHeader/BusinessScope/Scope[Type=”COUNTRY_C1”] _” – Column/Field used in both TSR, EUSR
 1. “**C4Country**”: The Country code of Receiver End User – ”There is no “field” in the transmitted data to hold the C4 country code, C3 must retrieved it from SP based on its KYC. If the specific Receiver has a Business Card for the Peppol Directory, then the Country Code required for reporting should match the Country Code of the Business Card” – Column/Field  used in both TSR, EUSR
 1. “**End User ID**”: This is implementation specific to each Service Provider and used to aggregate data - Column/Field used in EUSR only
+
 ### Sample Inbound reporting fields code snippet 
 // SampleReceiptPersister class which extends network.oxalis.api.persist.ReceiptPersister
 
@@ -108,7 +128,7 @@ public class SampleReceiptPersister implements ReceiptPersister {
     }
 
 ## Data Preparation or Aggregation
-For specific reporting period(i.e., from 1st till last day of month), SP need to prepare data by aggregating it.  Data aggregation feature is solely dependent on database that SP is/will be using. 
+For specific reporting period (i.e., from 1st till last day of month), SP need to prepare data by aggregating it.  Data aggregation feature is solely dependent on database that SP is/will be using. 
 
 ## Report Validation
 Validation of any document was never ever part of Oxalis codebase. 
