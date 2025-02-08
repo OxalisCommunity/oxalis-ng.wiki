@@ -1,6 +1,17 @@
 [![Oxalis NG Master Build](https://github.com/OxalisCommunity/oxalis-ng/workflows/Oxalis-NG%20Master%20Build/badge.svg)](https://github.com/OxalisCommunity/oxalis-ng/actions?query=workflow%3A%22Oxalis-NG%20Master%20Build%22)
 [![Maven Central](https://img.shields.io/maven-central/v/network.oxalis/oxalis-ng.svg)](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22network.oxalis%22%20AND%20a%3A%22oxalis-ng%22)
 
+***
+
+> ### Table of Contents
+> **[Oxalis](#Oxalis)**<br>
+> **[Oxalis Community](#Oxalis-Community)**<br>
+> **[Oxalis-NG](#Oxalis-NG)**<br>
+> **[Latest Information](#Latest-Information)**<br>
+
+
+***
+
 ## Oxalis
 [Oxalis](http://en.wikipedia.org/wiki/Common_wood_sorrel) is the leading open-source software implementation of OpenPeppol eDelivery Access Point (AS4) specifications. This repository was originally developed by Steinar Overbeck Cook (SendRegning) and later looked after by the Norwegian agency for Public Management and eGovernment (Difi) until March 2020.
 
