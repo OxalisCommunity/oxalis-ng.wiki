@@ -1,5 +1,3 @@
-## Detailed Oxalis‐NG Installation Guide
-
 ***
 
 > ## Table of Contents
