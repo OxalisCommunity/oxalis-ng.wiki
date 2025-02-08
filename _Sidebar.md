@@ -11,6 +11,7 @@
 * [Troubleshooting and FAQs](https://github.com/OxalisCommunity/oxalis-ng/wiki/Troubleshooting-and-FAQs)
 * [Best Practices](https://github.com/OxalisCommunity/oxalis-ng/wiki/Best-Practices)
 * [OpenPeppol Testbed Certification and Accreditation](https://github.com/OxalisCommunity/oxalis-ng/wiki/OpenPeppol-Testbed-Certification-and-Accreditation)
+* [Peppol Reporting](https://github.com/OxalisCommunity/oxalis-ng/wiki/Peppol-Reporting)
 
 
 
