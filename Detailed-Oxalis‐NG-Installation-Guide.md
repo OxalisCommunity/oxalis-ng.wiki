@@ -1,4 +1,4 @@
-## Oxalis-NG Installation Guide
+## Detailed Oxalis‐NG Installation Guide
 
 ***
 
