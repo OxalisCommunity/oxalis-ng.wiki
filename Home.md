@@ -14,7 +14,6 @@ We also provided **table of contents** in some pages where pages _are too long f
 > **[Oxalis-NG](#Oxalis-NG)**<br>
 > **[Latest Information](#Latest-Information)**<br>
 
-
 ***
 
 ## Oxalis
