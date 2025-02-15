@@ -21,7 +21,7 @@ Oxalis validates your AP certificate as part of startup and configures your inst
 4. Update the configuration entry `oxalis.conf` available at ```$OXALIS_HOME```
 
 ### Example Configuration
-```
+```bash
 oxalis.keystore: {
     path=POP000XXX_Test_AP.p12 <1>
     password = "<SOME-PASSWORD>" <2>
