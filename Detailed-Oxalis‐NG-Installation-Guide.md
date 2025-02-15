@@ -60,7 +60,7 @@ When running the following commands you should expect output similar to the one 
    # Where to store inbound files
     oxalis.path.inbound = /var/peppol/IN
    ```
-   More information can be found in the [Oxalis‐NG Configuration Guide](https://github.com/OxalisCommunity/oxalis-ng/wiki/Oxalis%E2%80%90NG-Configuration-Guide)
+   Additional configuration information can be found in the [Oxalis‐NG Configuration Guide](https://github.com/OxalisCommunity/oxalis-ng/wiki/Oxalis%E2%80%90NG-Configuration-Guide)
 7. Copy the file `oxalis-ng.war` into your Tomcat deployment directory, example:
    ```
    cp oxalis-dist/oxalis-ng-distribution/target/oxalis-ng-distribution-x.y.z/jee/oxalis-ng.war $CATALINA_HOME/apache-tomcat-10.1.33/webapps
@@ -76,13 +76,6 @@ When running the following commands you should expect output similar to the one 
 Testing and verification of your installation assume that you have performed above listed actions. 
 * You have obtained a Peppol Test AP Certificate. The running mode will be automatically detected by Oxalis-NG by validating your AP certificate.
 
-### Sending a sample invoice to Remote access point
-This is how you send a sample invoice to remote test access point using the test SML (SMK):
-```
-java -jar oxalis-ng-distribution-1.0.0-distro\bin\oxalis-ng-standalone.jar -f Sample.xml
-```
-Make sure endpoint exists and support respective profile. Verify that your sample invoice received at remote destination access point.
-
 ### Sending a sample invoice to your own local access point
 You need to override the use of the SML/SMP in order to send directly to your own access point. This is done by specifying the URL and providing public key of AP certificate
 
@@ -92,5 +85,11 @@ Here is how to send a sample invoice to your own local access point:
 java -jar oxalis-ng-distribution-1.0.0-distro\bin\oxalis-ng-standalone.jar -f Sample.xml -u http://localhost:8080/oxalis-ng/as4 --cert /path/to/your/POP000XXX_Test_AP.cer
 ````
 
+### Sending a sample invoice to Remote access point
+This is how you send a sample invoice to remote test access point using the test SML (SMK):
+```
+java -jar oxalis-ng-distribution-1.0.0-distro\bin\oxalis-ng-standalone.jar -f Sample.xml
+```
+Make sure endpoint exists and support respective profile. Verify that your sample invoice received at remote destination access point.
 
 Good luck!!!
