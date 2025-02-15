@@ -53,7 +53,8 @@ AP service provider can capture data from SBDH & AS4 message transmission by cre
 1. “**End User ID**”: This is implementation specific to each Service Provider and used to aggregate data - Column/Field used in EUSR only
 
 ### Sample Inbound reporting fields code snippet 
-// SampleReceiptPersister class which extends network.oxalis.api.persist.ReceiptPersister
+```
+// SampleReceiptPersister class which extends network.oxalis.ng.api.persist.ReceiptPersister
 
 
 @Singleton
@@ -101,9 +102,9 @@ public class SampleReceiptPersister implements ReceiptPersister {
     
     }
 }
-
+```
 ### Sample Outbound reporting fields code snippet 
-
+```
     private void outboundReportData(Tracer tracer, TransmissionRequest transmissionRequest, TransmissionResponse transmissionResponse) {
 
         //Other code omitted below and above, only reporting specific code for illustration purpose
@@ -126,7 +127,7 @@ public class SampleReceiptPersister implements ReceiptPersister {
         // Additional logic    
 
     }
-
+```
 ## Data Preparation or Aggregation
 For specific reporting period (i.e., from 1st till last day of month), SP need to prepare data by aggregating it.  Data aggregation feature is solely dependent on database that SP is/will be using. 
 
