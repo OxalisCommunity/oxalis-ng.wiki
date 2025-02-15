@@ -9,5 +9,4 @@
 * Download the latest binary artifacts provided by Norstella/Oxalis Community either from [GitHub Release](https://github.com/OxalisCommunity/oxalis-ng/releases) or from [Maven Repo](https://repo1.maven.org/maven2/network/oxalis/oxalis-ng-distribution/)
 * Deploy `oxalis-ng.war` to your Tomcat `webapps` directory. You can rename `oxalis-ng.war` war as per your wish
 * To send a sample message, refer [Oxalis-NG Example Message Send](ADDLINK)
-* You can also build Oxalis-NG yourself (_see [Build from Source](ADDLINK), though Not recommended_)
-* Oxalis is meant to be extended by means of plugin architecture rather than changing the Oxalis-NG source code. _Maintaining your copy of Oxalis-NG source code is Not recommended_
+* You can also build Oxalis-NG yourself (_refer [Build from Source](https://github.com/OxalisCommunity/oxalis-ng/wiki/Oxalis%E2%80%90NG-Development)_). Oxalis-NG is meant to be extended by means of plugin architecture rather than changing the Oxalis-NG source code. _Maintaining your copy of Oxalis-NG source code is Not recommended_
