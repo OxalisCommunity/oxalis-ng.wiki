@@ -53,7 +53,7 @@ AP service provider can capture data from SBDH & AS4 message transmission by cre
 1. “**End User ID**”: This is implementation specific to each Service Provider and used to aggregate data - Column/Field used in EUSR only
 
 ### Sample Inbound reporting fields code snippet 
-```
+```bash
 // SampleReceiptPersister class which extends network.oxalis.ng.api.persist.ReceiptPersister
 
 
@@ -104,7 +104,7 @@ public class SampleReceiptPersister implements ReceiptPersister {
 }
 ```
 ### Sample Outbound reporting fields code snippet 
-```
+```bash
     private void outboundReportData(Tracer tracer, TransmissionRequest transmissionRequest, TransmissionResponse transmissionResponse) {
 
         //Other code omitted below and above, only reporting specific code for illustration purpose
