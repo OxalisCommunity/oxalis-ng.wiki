@@ -62,7 +62,7 @@ When running the following commands you should expect output similar to the one 
    ```bash
    cp oxalis-dist/oxalis-ng-distribution/target/oxalis-ng-distribution-x.y.z/jee/oxalis-ng.war $CATALINA_HOME/apache-tomcat-10.1.33/webapps
    ```
-8. Start Tomcat, check the logs for any errors and make sure the [oxalis status page](http://localhost:8080/oxalis-ng/status) seems right (_the URL could be different based on your own setup_). **Note**: If you intend to terminate TLS in your Tomcat instance, the status pages reside at `https://localhost/oxalis-ng/status`
+8. Start Tomcat, check the logs for any errors and make sure the [oxalis status page](http://localhost:8080/oxalis-ng/as4/status) seems right (_the URL could be different based on your own setup_). **Note**: If you intend to terminate TLS in your Tomcat instance, the status pages reside at `https://localhost/oxalis-ng/status`
 
 9. Attempt to send a sample invoice using below command to your local access point setup:
    ```bash
