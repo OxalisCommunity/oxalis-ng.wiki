@@ -13,5 +13,6 @@
 * [Development](https://github.com/OxalisCommunity/oxalis-ng/wiki/Development)
 * [Troubleshooting and FAQs](https://github.com/OxalisCommunity/oxalis-ng/wiki/Troubleshooting-and-FAQs)
 * [Best Practices](https://github.com/OxalisCommunity/oxalis-ng/wiki/Best-Practices)
-* [Governance of Oxalis](https://github.com/OxalisCommunity/oxalis-ng/wiki/Governance-of-Oxalis)
 * [Known Limitation and Strategic decision](https://github.com/OxalisCommunity/oxalis-ng/wiki/Known-Limitation-and-Strategic-decision)
+* [Governance of Oxalis](https://github.com/OxalisCommunity/oxalis-ng/wiki/Governance-of-Oxalis)
+* [Oxalis Community Members](https://github.com/OxalisCommunity/oxalis-ng/wiki/Oxalis-Community-Members)
