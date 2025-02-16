@@ -18,7 +18,7 @@ You should consult the release notes :-)
 # Oxalis roadmap
 * [Oxalis Public Roadmap](https://github.com/orgs/OxalisCommunity/projects/12) -  Available to all users
 * [Oxalis Internal Roadmap](https://github.com/orgs/OxalisCommunity/projects/11) - Available to paying member (Gold Members)
-* [Oxalis Developer Roadmap](https://github.com/orgs/OxalisCommunity/projects/13) - Available to Developer and/or contributors
+* [Oxalis Developer Roadmap](https://github.com/orgs/OxalisCommunity/projects/13) - Available to developers and contributors
 
 # Change management Board
 Oxalis roadmap is driven by Oxalis Change Management Members (Elected Members): https://www.oxalis.network/omt
