@@ -21,4 +21,4 @@ You should consult the release notes :-)
 * [Oxalis Developer Roadmap](https://github.com/orgs/OxalisCommunity/projects/13) - Available to Developer and/or contributors
 
 # Change management Board
-Oxalis roadmap is driven by Oxalis Change Management Members (Elected Members)
+Oxalis roadmap is driven by Oxalis Change Management Members (Elected Members): https://www.oxalis.network/omt
