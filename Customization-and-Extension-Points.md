@@ -1,12 +1,12 @@
 ***
 
 > ## Table of Contents
-> **[Customizing Oxalis](#Customizing-Oxalis)**<br>
+> **[Customization](#Customization)**<br>
 > **[Extension Points](#Extension-Points)**<br>
 
 ***
 
-## Customizing Oxalis 
+## Customization 
 ### Plugin
 Maven dependency
 ```
