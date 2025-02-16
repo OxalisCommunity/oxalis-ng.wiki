@@ -5,9 +5,8 @@
 > **[Checklist](#Checklist)**<br>
 > **[Installation Steps](#Installation-Steps)**<br>
 > **[Testing and verifying your installation](#Testing-and-verifying-your-installation)**<br>
-   >**[Sending a sample invoice to Remote access point](#Sending-a-sample-invoice-to-Remote-access-point)**<br>
-   >**[Sending a sample invoice to your own local access point](#Sending-a-sample-invoice-to-your-own-local-access-point)**<br>
-
+>**[Sending a sample invoice to your own local access point](#Sending-a-sample-invoice-to-your-own-local-access-point)**<br>
+>**[Sending a sample invoice to Remote access point](#Sending-a-sample-invoice-to-Remote-access-point)**<br>
 ***
 
 ## Prerequisites
