@@ -3,7 +3,7 @@
 * [Home](https://github.com/OxalisCommunity/oxalis-ng/wiki)
 * [License & COPYRIGHT](https://github.com/OxalisCommunity/oxalis-ng/wiki/License-&-COPYRIGHT)
 * [Basic Components](https://github.com/OxalisCommunity/oxalis-ng/wiki/Basic-Components)
-* [Oxalis‐NG Installation Guide](https://github.com/OxalisCommunity/oxalis-ng/wiki/Oxalis%E2%80%90NG-Installation-Guide)
+* [Installation Guide](https://github.com/OxalisCommunity/oxalis-ng/wiki/Installation-Guide)
   * [Detailed Installation Guide](https://github.com/OxalisCommunity/oxalis-ng/wiki/Detailed-Installation-Guide)
     * [Get and Configure Peppol AP Certificate](https://github.com/OxalisCommunity/oxalis-ng/wiki/Get-and-Configure-Peppol-AP-Certificate)
 * [OpenPeppol Testbed Certification and Accreditation](https://github.com/OxalisCommunity/oxalis-ng/wiki/OpenPeppol-Testbed-Certification-and-Accreditation)
