@@ -58,7 +58,7 @@ When running the following commands you should expect output similar to the one 
    # Where to store inbound files
     oxalis.path.inbound = /var/peppol/IN
    ```
-   Additional configuration information can be found in the [Oxalis‐NG Configuration Guide](https://github.com/OxalisCommunity/oxalis-ng/wiki/Oxalis%E2%80%90NG-Configuration-Guide)
+   Additional configuration information can be found in the [Configuration Guide](https://github.com/OxalisCommunity/oxalis-ng/wiki/Configuration-Guide)
 7. Copy the file `oxalis-ng.war` into your Tomcat deployment directory, example:
    ```bash
    cp oxalis-dist/oxalis-ng-distribution/target/oxalis-ng-distribution-x.y.z/jee/oxalis-ng.war $CATALINA_HOME/apache-tomcat-10.1.33/webapps
