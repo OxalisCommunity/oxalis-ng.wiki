@@ -68,7 +68,6 @@ Inside this localhost folder - create a file named oxalis-ng.xml containing:
 <!-- The 'docBase' attribute will define the main application to be run. -->
 <!-- For more information see https://tomcat.apache.org/tomcat-10.1-doc/index.html -->
 
-<!-- <Context docBase="C:\Oxalis-And-OpenPeppol\Oxalis\binary\oxalis-distribution-7.0.0-distro\jee\oxalis" > -->
 <Context docBase="C:\Oxalis-And-OpenPeppol\Oxalis\Oxalis-NG\oxalis-ng-war-1.0.0.war" >
     
    <!-- Optionally define the OXALIS_HOME environment variable  -->
@@ -110,6 +109,22 @@ The easiest way to see that the AS4 endpoint is up, and running is to visit its 
 If we now visit ``localhost:8080/oxalis-ng/as4`` we will be greeted with the message ``Hello AS4 world``
 
 
-
 ## Oxalis Outbound Standalone folder structure for Plugin and Extensions
-==TODO===
+Oxalis-NG Outbound Standalone folder structure will be something like this:
+
+<pre>
+C:/Oxalis-And-OpenPeppol/Oxalis/Oxalis-NG/    <-- Base folder, we will run our commands from here
+├── standalone/    <-- We will putt our regular <em>Oxalis Standalone</em> application here...
+│   ├── oxalis-ng-standalone.jar
+│   ├── posibly-other.jar
+│   └── ...
+└── ext/    <-- ...and our <em>AS4</em> extension here
+    ├── ext-1.jar
+    ├── ext-2r.jar
+    └── ...
+</pre>
+
+To run our combined application all we need to do is to run the following command (This command assumes we are standing in our base folder):
+<pre>
+java -classpath "standalone/*;ext/*" network.oxalis.ng.Main [followd by the argument like -f c:\some-invoice.xml]
+</pre>
