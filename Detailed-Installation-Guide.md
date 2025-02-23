@@ -4,9 +4,10 @@
 > **[Prerequisites](#Prerequisites)**<br>
 > **[Checklist](#Checklist)**<br>
 > **[Installation Steps](#Installation-Steps)**<br>
+> ***[Standalone setup additional details](#Standalone-setup-additional-details)***<br>
 > **[Testing and verifying your installation](#Testing-and-verifying-your-installation)**<br>
->**[Sending a sample invoice to your own local access point](#Sending-a-sample-invoice-to-your-own-local-access-point)**<br>
->**[Sending a sample invoice to Remote access point](#Sending-a-sample-invoice-to-Remote-access-point)**<br>
+> ***[Sending a sample invoice to your own local access point](#Sending-a-sample-invoice-to-your-own-local-access-point)***<br>
+> ***[Sending a sample invoice to Remote access point](#Sending-a-sample-invoice-to-Remote-access-point)***<br>
 ***
 
 ## Prerequisites
@@ -69,7 +70,7 @@ When running the following commands you should expect output similar to the one 
    java -jar oxalis-ng-distribution-1.0.0-distro\bin\oxalis-ng-standalone.jar -f Sample.xml -u http://localhost:8080/oxalis-ng/as4 --cert /path/to/your/POP000XXX_Test_AP.cer
    ```
 
-### Installation - Standalone additional details
+### Standalone setup additional details
 ==TODO==
 
 ## Testing and verifying your installation  
