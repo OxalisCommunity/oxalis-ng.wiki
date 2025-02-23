@@ -114,13 +114,13 @@ Oxalis-NG Outbound Standalone folder structure will be something like this:
 
 <pre>
 C:/Oxalis-And-OpenPeppol/Oxalis/Oxalis-NG/    <-- Base folder, we will run our commands from here
-├── standalone/    <-- We will putt our regular <em>Oxalis Standalone</em> application here...
+├── standalone/    <-- We will put our regular <em>Oxalis-NG Standalone</em> application here...
 │   ├── oxalis-ng-standalone.jar
 │   ├── posibly-other.jar
 │   └── ...
-└── ext/    <-- ...and our <em>AS4</em> extension here
+└── ext/    <-- ...and our <em>Ext</em>/extension here
     ├── ext-1.jar
-    ├── ext-2r.jar
+    ├── ext-2.jar
     └── ...
 </pre>
 
