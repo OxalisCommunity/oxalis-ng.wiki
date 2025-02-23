@@ -6,6 +6,7 @@
 * [Installation Guide](https://github.com/OxalisCommunity/oxalis-ng/wiki/Installation-Guide)
   * [Detailed Installation Guide](https://github.com/OxalisCommunity/oxalis-ng/wiki/Detailed-Installation-Guide)
     * [Get and Configure Peppol AP Certificate](https://github.com/OxalisCommunity/oxalis-ng/wiki/Get-and-Configure-Peppol-AP-Certificate)
+  * [Standalone Setup Details](https://github.com/OxalisCommunity/oxalis-ng/wiki/Standalone-Setup-Details)
 * [OpenPeppol Testbed Certification and Accreditation](https://github.com/OxalisCommunity/oxalis-ng/wiki/OpenPeppol-Testbed-Certification-and-Accreditation)
 * [Peppol Reporting](https://github.com/OxalisCommunity/oxalis-ng/wiki/Peppol-Reporting)
 * [Configuration Guide](https://github.com/OxalisCommunity/oxalis-ng/wiki/Configuration-Guide)
