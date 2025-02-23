@@ -68,6 +68,10 @@ When running the following commands you should expect output similar to the one 
    ```bash
    java -jar oxalis-ng-distribution-1.0.0-distro\bin\oxalis-ng-standalone.jar -f Sample.xml -u http://localhost:8080/oxalis-ng/as4 --cert /path/to/your/POP000XXX_Test_AP.cer
    ```
+
+### Installation - Standalone additional details
+==TODO==
+
 ## Testing and verifying your installation  
 Testing and verification of your installation assume that you have performed above listed actions. 
 * You have obtained a Peppol Test AP Certificate. The running mode will be automatically detected by Oxalis-NG by validating your AP certificate.
