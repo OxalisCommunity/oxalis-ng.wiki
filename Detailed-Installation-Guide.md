@@ -71,7 +71,7 @@ When running the following commands you should expect output similar to the one 
    ```
 
 ### Standalone setup additional details
-==TODO==
+You can find additional/alternate way to configure Standalone (Inbound & outbound) at [Standalone Setup Details](https://github.com/OxalisCommunity/oxalis-ng/wiki/Standalone-Setup-Details)
 
 ## Testing and verifying your installation  
 Testing and verification of your installation assume that you have performed above listed actions. 
