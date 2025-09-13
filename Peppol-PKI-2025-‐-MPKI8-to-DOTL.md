@@ -45,4 +45,21 @@ OpenPeppol will issue **Production certificates under DOTL only after a Service 
        * **Bundle PKCS#7 format** "**signed certificate**" with "**private key**". This can be done like: `openssl pkcs12 -export -inkey private_key.key -in Certificate_PKCS7_PEM_ABC.pem -out POP000001_NEW_PKI_Test_AP.p12 -name cert`, where "Certificate_PKCS7_PEM_ABC.pem" is signed certificate you downloaded from DigiCert in PEM format.	
 
 ***
-	
+**Peppol PKI 2025 support in Oxalis**:
+* [Oxalis-NG v1.2.0-RC4 (Release Candidate)](https://github.com/OxalisCommunity/oxalis-ng/releases/tag/v1.2.0-RC4) onward support dual capability for both new PKI (DOTL) CA chains and old PKI (MPKI8) CA chains
+* [Oxalis 7.2.0-RC3](https://github.com/OxalisCommunity/oxalis/releases/tag/v7.2.0-RC3)/Oxalis-AS4 7.2.0-RC3 (Release Candidate)](https://github.com/OxalisCommunity/Oxalis-AS4/releases/tag/v7.2.0-RC3) onward support dual capability for both new PKI (DOTL) CA chains and old PKI (MPKI8) CA chains
+
+**Demo:**
+Demo was arranged in **Oxalis Technical meeting** on **September 3rd, 2025** covering following scenarios (https://www.oxalis.network/join): 
+1. Sending with old PKI (MPKI8) AP certificate to remote AP still using old PKI (MPKI8) AP certificate & old MPKI8 public AP certificate in SMP (Some Random Test AP)
+2. Sending with new PKI (DOTL) AP certificate to remote AP still using old PKI (MPKI8) AP certificate & old MPKI8 public AP certificate in SMP (Some Random Test AP)
+3. Sending with old PKI (MPKI8) AP certificate to remote AP still using new PKI (DOTL) AP certificate & new DOTL public AP certificate in SMP (Using Norstella new public certificate)
+4. Sending with new PKI (DOTL) AP certificate to remote AP still using new PKI (DOTL) AP certificate & new DOTL public AP certificate in SMP (Using Norstella new public certificate)
+
+**Additional reference/links:** 
+* **Confluence**: https://openpeppol.atlassian.net/wiki/spaces/OPMA/pages/4446552067/Peppol+PKI+2025 (**Parent Page**)
+  * https://openpeppol.atlassian.net/wiki/spaces/OPMA/pages/693796875/Peppol+PKI+2025+-+Dedicated+Migration+Guideline
+  * https://openpeppol.atlassian.net/wiki/spaces/OPMA/pages/3977936899/Peppol+PKI+2025+-+Certificate+Authority+Migration+Plan
+  * https://openpeppol.atlassian.net/wiki/spaces/OPMA/pages/4344053761/Peppol+PKI+2025+-+Certificate+Authorities
+  * https://openpeppol.atlassian.net/wiki/spaces/OPMA/pages/4439080961/Peppol+PKI+2025+-+Issuing+and+Enrolment+Process
+* **Peppol PKI 2025 - Webinar**: https://openpeppol.atlassian.net/wiki/spaces/OPMA/pages/4547936257/Peppol+PKI+2025+-+Webinar
