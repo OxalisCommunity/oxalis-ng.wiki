@@ -30,3 +30,19 @@ OpenPeppol will issue **Production certificates under DOTL only after a Service 
 * **After T2 (2026-04-01 00:00:00 UTC)** remove **old PKI (MPKI8) CA chain from trust store**
 
 ***
+**Certificate Request and Enrolment Process:**
+* **Certificate Request: New PKI (DOTL) Test AP certificate** by raising ticket in [OpenPeppol Service Desk](https://openpeppol.atlassian.net/servicedesk/customer/portal/1) 
+  * You need to mention your choice for "**Certificate Enrolment Method**" i.e., "**Web Based Enrolment**" or "**CSR Based Enrolment**". For details, refer: https://openpeppol.atlassian.net/wiki/spaces/OPMA/pages/4439080961/Peppol+PKI+2025+-+Issuing+and+Enrolment+Process
+* **Enrolment Process**: 
+  * **Web Based Enrolment**: _**DOTL** web-based enrolment process is similar to existing **MPKI** based enrolment (process is similar though UI is different)_ **but** considered as less secure way of issuing the private key pair since it needs to happen on a computer that is connected to the Internet and web browser. So, recommendation is to use CSR Based Enrolment. 
+  * **CSR Based Enrolment:** This method allows for generation of the private key-pair on an **offline** computer where the **private key does not need to leave the offline environment**. Instead, a **Certificate Signing Request (CSR)** is generated from the private key and then **uploaded to the DigiCert portal**.
+     * **General guidance to generate PKCS#12 keystore using CSR based Enrolment**. _**Note** that this is example illustration only, please follow general guidance from OpenPeppol when in doubt._
+       * **Generate a private key**: `openssl genpkey -algorithm RSA -out private_key.key -aes256`
+       * **Retrieve CSR from from the private key**: `openssl req -new -key private_key.key -out private_key.csr -subj "/C=BE“`
+       * You can verify CSR with tools like: https://redkestrel.co.uk/tools/decoder or https://ssltools.godaddy.com/views/csrDecoder or https://www.sslchecker.com/csr/decode  
+       * **Meanwhile you might have received "enrolment code" via SMS from "OpenPEPPOL" and email from "no-reply@digicert.com" with subject "Certificate enrollment confirmation" containing link.**
+       * Follow the link, Authenticate enrollment with "Seat ID" and "Enrollment Code", click next, enter your CSR and click "Submit". A signed certificate in PKCS#7 format is returned (in both **DER** and **PEM** format). **Download** Signed Certificate. 
+       * **Bundle PKCS#7 format** "**signed certificate**" with "**private key**". This can be done like: `openssl pkcs12 -export -inkey private_key.key -in Certificate_PKCS7_PEM_ABC.pem -out POP000001_NEW_PKI_Test_AP.p12 -name cert`, where "Certificate_PKCS7_PEM_ABC.pem" is signed certificate you downloaded from DigiCert in PEM format.	
+
+***
+	
