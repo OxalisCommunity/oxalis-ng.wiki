@@ -10,7 +10,7 @@ OpenPeppol will issue **Production certificates under DOTL only after a Service 
   * **Service providers** can obtain **test certificates** from the **new PKI (DOTL)** 
 * **T1 (2026-02-11 00:00:00 UTC) – Target Date:** 
   * All Service Providers must have implemented the **dual capability to entrust both [new PKI (DOTL) CA chains](https://openpeppol.atlassian.net/wiki/spaces/OPMA/pages/4344053761/Peppol+PKI+2025+-+Certificate+Authorities) and [old PKI (MPKI8) CA chains](https://openpeppol.atlassian.net/wiki/spaces/OPMA/pages/193069072/Introduction+to+the+revised+PKI+Certificate+infrastructure+and+issuing+process)** 
-  * _As per latest information, “dual capability” test suite is Not yet available in [OpenPeppol Testbed](https://www.testbed.peppol.org/changelog)_
+  * _As per latest information, “dual capability” test suite aka "**PKI Migration Test Suite**" is Not yet available in [OpenPeppol Testbed](https://www.testbed.peppol.org/changelog)_
 * **T2 (2026-04-01 00:00:00 UTC) – Target Date:** 
   * All valid **old PKI (MPKI8)** certificates are revoked. 
   * All Service Providers must entrust only **[New PKI (DOTL) CA Chain](https://openpeppol.atlassian.net/wiki/x/AQDtAgE)**
