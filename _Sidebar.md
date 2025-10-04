@@ -10,6 +10,7 @@
   * [Standalone Setup Details](https://github.com/OxalisCommunity/oxalis-ng/wiki/Standalone-Setup-Details)
 * [OpenPeppol Testbed Certification and Accreditation](https://github.com/OxalisCommunity/oxalis-ng/wiki/OpenPeppol-Testbed-Certification-and-Accreditation)
 * [**Peppol-PKI-2025**](https://github.com/OxalisCommunity/oxalis-ng/wiki/Peppol-PKI-2025-%E2%80%90-MPKI8-to-DOTL)
+* [**CNAME to NAPTR**](https://github.com/OxalisCommunity/oxalis-ng/wiki/CNAME-to-NAPTR)
 * [Peppol Reporting](https://github.com/OxalisCommunity/oxalis-ng/wiki/Peppol-Reporting)
 * [Configuration Guide](https://github.com/OxalisCommunity/oxalis-ng/wiki/Configuration-Guide)
 * [Customization and Extension Points](https://github.com/OxalisCommunity/oxalis-ng/wiki/Customization-and-Extension-Points)
