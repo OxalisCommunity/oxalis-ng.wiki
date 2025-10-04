@@ -46,8 +46,8 @@ OpenPeppol will issue **Production certificates under DOTL only after a Service 
 
 ***
 **Peppol PKI 2025 support in Oxalis**:
-* [Oxalis-NG v1.2.0-RC4 (Release Candidate)](https://github.com/OxalisCommunity/oxalis-ng/releases/tag/v1.2.0-RC4) onward support dual capability for both new PKI (DOTL) CA chains and old PKI (MPKI8) CA chains
-* [Oxalis 7.2.0-RC3 (Release Candidate)](https://github.com/OxalisCommunity/oxalis/releases/tag/v7.2.0-RC3)**/**[Oxalis-AS4 7.2.0-RC3 (Release Candidate)](https://github.com/OxalisCommunity/Oxalis-AS4/releases/tag/v7.2.0-RC3) onward support dual capability for both new PKI (DOTL) CA chains and old PKI (MPKI8) CA chains
+* [Oxalis-NG v1.2.0-RC7 (Release Candidate)](https://github.com/OxalisCommunity/oxalis-ng/releases/tag/v1.2.0-RC7) onward support dual capability for both new PKI (DOTL) CA chains and old PKI (MPKI8) CA chains
+* [Oxalis 7.2.0-RC4 (Release Candidate)](https://github.com/OxalisCommunity/oxalis/releases/tag/v7.2.0-RC4)**/**[Oxalis-AS4 7.2.0-RC4 (Release Candidate)](https://github.com/OxalisCommunity/Oxalis-AS4/releases/tag/v7.2.0-RC4) onward support dual capability for both new PKI (DOTL) CA chains and old PKI (MPKI8) CA chains
 
 **Demo:**
 Demo was arranged in **Oxalis Technical meeting** on **September 3rd, 2025** covering following scenarios (https://www.oxalis.network/join): 
