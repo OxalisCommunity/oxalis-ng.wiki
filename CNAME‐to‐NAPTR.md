@@ -1,0 +1,1 @@
+CNAME to NAPTR configuration in different Oxalis Versions
