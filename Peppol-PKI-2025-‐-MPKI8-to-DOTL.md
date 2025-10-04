@@ -47,15 +47,15 @@ OpenPeppol will issue **Production certificates under DOTL only after a Service 
 ***
 **Peppol PKI 2025 support in Oxalis**:
 * [**Oxalis-NG v1.2.0-RC7 (Release Candidate)**](https://github.com/OxalisCommunity/oxalis-ng/releases/tag/v1.2.0-RC7) onward support dual compatibility with both the new DOTL CA chain and the legacy MPKI8 CA chain. Starting from this release, Oxalis-NG supports successful execution of both OpenPeppol PKI migration test suites:
-  * [**PKI Migration Test Suite (for G2)**](https://www.testbed.peppol.org/pki-migration-testing/g2/documentation):
+  * [**PKI Migration Test Suite (for G2)**](https://www.testbed.peppol.org/pki-migration-testing/g2/documentation): _Deploy the specified Oxalis-NG version (dual capability) with your G2 certificate_
 ![PKI_RECEPTION_MIGRATION_TEST_SUITE-G2_Oxalis-NG_1 2 RC7](https://github.com/user-attachments/assets/4bb3788e-e43f-4c41-bfdc-ff9cf81c50d8)
-  * [**PKI Migration Test Suite (for G3)**](https://www.testbed.peppol.org/pki-migration-testing/g3/documentation)
+  * [**PKI Migration Test Suite (for G3)**](https://www.testbed.peppol.org/pki-migration-testing/g3/documentation): _Deploy/Use the specified Oxalis-NG version (dual capability) with your G3 certificate_
 ![PKI_COMPLETE _MIGRATION_TEST_SUITE-G3_Oxalis-NG_1 2 RC7](https://github.com/user-attachments/assets/c1c8f27e-5753-4721-ac50-b2e3a14f8eca)
 
 * [**Oxalis 7.2.0-RC4 (Release Candidate)**](https://github.com/OxalisCommunity/oxalis/releases/tag/v7.2.0-RC4)**/**[**Oxalis-AS4 7.2.0-RC4 (Release Candidate)**](https://github.com/OxalisCommunity/Oxalis-AS4/releases/tag/v7.2.0-RC4) onward support dual compatibility with both the new DOTL CA chain and the legacy MPKI8 CA chain. Starting from this release, Oxalis/Oxalis-AS4 supports successful execution of both OpenPeppol PKI migration test suites:
-  * [**PKI Migration Test Suite (for G2)**](https://www.testbed.peppol.org/pki-migration-testing/g2/documentation)
+  * [**PKI Migration Test Suite (for G2)**](https://www.testbed.peppol.org/pki-migration-testing/g2/documentation): _Deploy the specified Oxalis/Oxalis-AS4 version (dual capability) with your G2 certificate_
 ![PKI_RECEPTION_MIGRATION_TEST_SUITE-G2_Oxalis_and_Oxalis-AS4_7 2 0-RC4](https://github.com/user-attachments/assets/c1966787-a07c-4c39-a005-914f765390fc)
-  * [**PKI Migration Test Suite (for G3)**](https://www.testbed.peppol.org/pki-migration-testing/g3/documentation)
+  * [**PKI Migration Test Suite (for G3)**](https://www.testbed.peppol.org/pki-migration-testing/g3/documentation): _Deploy/Use the specified Oxalis/Oxalis-AS4 version (dual capability) with your G3 certificate_
 ![PKI_COMPLETE _MIGRATION_TEST_SUITE-G3_Oxalis_and_Oxalis-AS4_7 2 0-RC4](https://github.com/user-attachments/assets/89059b6f-4127-455b-887a-8ff8a81b05d3)
 
 **Additional reference/links:** 
