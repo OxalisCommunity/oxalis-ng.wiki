@@ -46,15 +46,17 @@ OpenPeppol will issue **Production certificates under DOTL only after a Service 
 
 ***
 **Peppol PKI 2025 support in Oxalis**:
-* [Oxalis-NG v1.2.0-RC7 (Release Candidate)](https://github.com/OxalisCommunity/oxalis-ng/releases/tag/v1.2.0-RC7) onward support dual capability for both new PKI (DOTL) CA chains and old PKI (MPKI8) CA chains
-* [Oxalis 7.2.0-RC4 (Release Candidate)](https://github.com/OxalisCommunity/oxalis/releases/tag/v7.2.0-RC4)**/**[Oxalis-AS4 7.2.0-RC4 (Release Candidate)](https://github.com/OxalisCommunity/Oxalis-AS4/releases/tag/v7.2.0-RC4) onward support dual capability for both new PKI (DOTL) CA chains and old PKI (MPKI8) CA chains
+* [**Oxalis-NG v1.2.0-RC7 (Release Candidate)**](https://github.com/OxalisCommunity/oxalis-ng/releases/tag/v1.2.0-RC7) onward support dual compatibility with both the new DOTL CA chain and the legacy MPKI8 CA chain. Starting from this release, Oxalis-NG supports successful execution of both OpenPeppol PKI migration test suites:
+  * [**PKI Migration Test Suite (for G2)**](https://www.testbed.peppol.org/pki-migration-testing/g2/documentation):
+![PKI_RECEPTION_MIGRATION_TEST_SUITE-G2_Oxalis-NG_1 2 RC7](https://github.com/user-attachments/assets/4bb3788e-e43f-4c41-bfdc-ff9cf81c50d8)
+  * [**PKI Migration Test Suite (for G3)**](https://www.testbed.peppol.org/pki-migration-testing/g3/documentation)
+![PKI_COMPLETE _MIGRATION_TEST_SUITE-G3_Oxalis-NG_1 2 RC7](https://github.com/user-attachments/assets/c1c8f27e-5753-4721-ac50-b2e3a14f8eca)
 
-**Demo:**
-Demo was arranged in **Oxalis Technical meeting** on **September 3rd, 2025** covering following scenarios (https://www.oxalis.network/join): 
-1. Sending with old PKI (MPKI8) AP certificate to remote AP still using old PKI (MPKI8) AP certificate & old MPKI8 public AP certificate in SMP (Some Random Test AP)
-2. Sending with new PKI (DOTL) AP certificate to remote AP still using old PKI (MPKI8) AP certificate & old MPKI8 public AP certificate in SMP (Some Random Test AP)
-3. Sending with old PKI (MPKI8) AP certificate to remote AP still using new PKI (DOTL) AP certificate & new DOTL public AP certificate in SMP (Using Norstella new public certificate)
-4. Sending with new PKI (DOTL) AP certificate to remote AP still using new PKI (DOTL) AP certificate & new DOTL public AP certificate in SMP (Using Norstella new public certificate)
+* [**Oxalis 7.2.0-RC4 (Release Candidate)**](https://github.com/OxalisCommunity/oxalis/releases/tag/v7.2.0-RC4)**/**[**Oxalis-AS4 7.2.0-RC4 (Release Candidate)**](https://github.com/OxalisCommunity/Oxalis-AS4/releases/tag/v7.2.0-RC4) onward support dual compatibility with both the new DOTL CA chain and the legacy MPKI8 CA chain. Starting from this release, Oxalis/Oxalis-AS4 supports successful execution of both OpenPeppol PKI migration test suites:
+  * [**PKI Migration Test Suite (for G2)**](https://www.testbed.peppol.org/pki-migration-testing/g2/documentation)
+![PKI_RECEPTION_MIGRATION_TEST_SUITE-G2_Oxalis_and_Oxalis-AS4_7 2 0-RC4](https://github.com/user-attachments/assets/c1966787-a07c-4c39-a005-914f765390fc)
+  * [**PKI Migration Test Suite (for G3)**](https://www.testbed.peppol.org/pki-migration-testing/g3/documentation)
+![PKI_COMPLETE _MIGRATION_TEST_SUITE-G3_Oxalis_and_Oxalis-AS4_7 2 0-RC4](https://github.com/user-attachments/assets/89059b6f-4127-455b-887a-8ff8a81b05d3)
 
 **Additional reference/links:** 
 * **Confluence**: https://openpeppol.atlassian.net/wiki/spaces/OPMA/pages/4446552067/Peppol+PKI+2025 (**Parent Page**)
@@ -63,3 +65,7 @@ Demo was arranged in **Oxalis Technical meeting** on **September 3rd, 2025** cov
   * https://openpeppol.atlassian.net/wiki/spaces/OPMA/pages/4344053761/Peppol+PKI+2025+-+Certificate+Authorities
   * https://openpeppol.atlassian.net/wiki/spaces/OPMA/pages/4439080961/Peppol+PKI+2025+-+Issuing+and+Enrolment+Process
 * **Peppol PKI 2025 - Webinar**: https://openpeppol.atlassian.net/wiki/spaces/OPMA/pages/4547936257/Peppol+PKI+2025+-+Webinar
+* **OpenPeppol Testbed**: https://www.testbed.peppol.org/
+   * **PKI Migration Testing**: https://www.testbed.peppol.org/pki-migration-testing
+     * **PKI Migration Test Suite (for G2)**: https://www.testbed.peppol.org/pki-migration-testing/g2/documentation
+     * **PKI Migration Test Suite (for G3)**: https://www.testbed.peppol.org/pki-migration-testing/g3/documentation (_This suite requires participants to be published in an SMP that is configured with a G3 SMP certificate_)
