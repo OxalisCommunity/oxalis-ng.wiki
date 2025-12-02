@@ -47,9 +47,11 @@ OpenPeppol will issue **Production certificates under DOTL only after a Service 
 ***
 **Peppol PKI 2025 support in Oxalis**:
 * [**Oxalis-NG v1.2.0**](https://github.com/OxalisCommunity/oxalis-ng/releases/tag/v1.2.0) onward support dual compatibility with both the new DOTL CA chain and the legacy MPKI8 CA chain. Starting from this release, Oxalis-NG supports successful execution of both OpenPeppol PKI migration test suites:
-  * [**PKI Migration Test Suite (for G2)**](https://www.testbed.peppol.org/pki-migration-testing/g2/documentation): _Deploy the specified Oxalis-NG version (dual capability) with your G2 certificate_
-![PKI_RECEPTION_MIGRATION_TEST_SUITE-G2_Oxalis-NG_1 2](https://github.com/user-attachments/assets/4bb3788e-e43f-4c41-bfdc-ff9cf81c50d8)
-  * [**PKI Migration Test Suite (for G3)**](https://www.testbed.peppol.org/pki-migration-testing/g3/documentation): _Deploy/Use the specified Oxalis-NG version (dual capability) with your G3 certificate_
+  * [**PKI Migration Test Suite (for G2) - PKI RECEPTION MIGRATION TEST SUITE (G2)**](https://www.testbed.peppol.org/pki-migration-testing/g2/edelivery/42): _Deploy the specified Oxalis-NG version (dual capability) with your G2 certificate_
+![PKI_RECEPTION_MIGRATION_TEST_SUITE_G2_Oxalis-NG_1 2 0](https://github.com/user-attachments/assets/65400862-6af1-4264-87ff-9b709a1ef67d)
+ * [**PKI Migration Test Suite (for G3) - PKI SUBMISSION MIGRATION TEST SUITE (G3)**](https://www.testbed.peppol.org/pki-migration-testing/g3/edelivery/43): _Deploy/Use the specified Oxalis-NG version (dual capability) with your G3 certificate_
+![PKI_SUBMISSION_MIGRATION_TEST_SUITE_G3_Oxalis-NG_1 2 0](https://github.com/user-attachments/assets/ea22ce06-7c2a-4c65-8e98-bf6eb597ba06)
+ * [**PKI Migration Test Suite (for G3)- PKI COMPLETE MIGRATION TEST SUITE (G3)**](https://www.testbed.peppol.org/pki-migration-testing/g3/edelivery/41): _Deploy/Use the specified Oxalis-NG version (dual capability) with your G3 certificate_
 ![PKI_COMPLETE _MIGRATION_TEST_SUITE-G3_Oxalis-NG_1 2](https://github.com/user-attachments/assets/c1c8f27e-5753-4721-ac50-b2e3a14f8eca)
 
 * [**Oxalis 7.2.0**](https://github.com/OxalisCommunity/oxalis/releases/tag/v7.2.0)**/**[**Oxalis-AS4 7.2.0**](https://github.com/OxalisCommunity/Oxalis-AS4/releases/tag/v7.2.0) onward support dual compatibility with both the new DOTL CA chain and the legacy MPKI8 CA chain. Starting from this release, Oxalis/Oxalis-AS4 supports successful execution of both OpenPeppol PKI migration test suites:
