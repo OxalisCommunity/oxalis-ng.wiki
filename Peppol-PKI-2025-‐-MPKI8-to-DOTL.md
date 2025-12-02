@@ -50,7 +50,7 @@ OpenPeppol will issue **Production certificates under DOTL only after a Service 
   * [**PKI Migration Test Suite (for G2) - PKI RECEPTION MIGRATION TEST SUITE (G2)**](https://www.testbed.peppol.org/pki-migration-testing/g2/edelivery/42): _Deploy the specified Oxalis-NG version (dual capability) with your G2 certificate_
 ![PKI_RECEPTION_MIGRATION_TEST_SUITE_G2_Oxalis-NG_1 2 0](https://github.com/user-attachments/assets/65400862-6af1-4264-87ff-9b709a1ef67d)
  * [**PKI Migration Test Suite (for G3) - PKI SUBMISSION MIGRATION TEST SUITE (G3)**](https://www.testbed.peppol.org/pki-migration-testing/g3/edelivery/43): _Deploy/Use the specified Oxalis-NG version (dual capability) with your G3 certificate_
-![PKI_SUBMISSION_MIGRATION_TEST_SUITE_G3_Oxalis-NG_1 2 0](https://github.com/user-attachments/assets/ea22ce06-7c2a-4c65-8e98-bf6eb597ba06)
+![PKI_SUBMISSION_MIGRATION_TEST_SUITE_G3_Oxalis-NG_1 2 0](https://github.com/user-attachments/assets/29cb1c5b-8125-4162-ac6a-a09f807c5c44)
  * [**PKI Migration Test Suite (for G3)- PKI COMPLETE MIGRATION TEST SUITE (G3)**](https://www.testbed.peppol.org/pki-migration-testing/g3/edelivery/41): _Deploy/Use the specified Oxalis-NG version (dual capability) with your G3 certificate_
 ![PKI_COMPLETE _MIGRATION_TEST_SUITE-G3_Oxalis-NG_1 2](https://github.com/user-attachments/assets/c1c8f27e-5753-4721-ac50-b2e3a14f8eca)
 
