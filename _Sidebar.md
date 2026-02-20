@@ -9,6 +9,7 @@
     * [Get and Configure Peppol AP Certificate](https://github.com/OxalisCommunity/oxalis-ng/wiki/Get-and-Configure-Peppol-AP-Certificate)
   * [Standalone Setup Details](https://github.com/OxalisCommunity/oxalis-ng/wiki/Standalone-Setup-Details)
 * [OpenPeppol Testbed Certification and Accreditation](https://github.com/OxalisCommunity/oxalis-ng/wiki/OpenPeppol-Testbed-Certification-and-Accreditation)
+* [**OpenPeppol SML Migration Plan 2026**](https://github.com/OxalisCommunity/oxalis-ng/wiki/OpenPeppol-SML-insourcing-migration-plan)
 * [**Peppol-PKI-2025**](https://github.com/OxalisCommunity/oxalis-ng/wiki/Peppol-PKI-2025-%E2%80%90-MPKI8-to-DOTL)
 * [**CNAME to NAPTR**](https://github.com/OxalisCommunity/oxalis-ng/wiki/CNAME-to-NAPTR)
 * [Peppol Reporting](https://github.com/OxalisCommunity/oxalis-ng/wiki/Peppol-Reporting)
