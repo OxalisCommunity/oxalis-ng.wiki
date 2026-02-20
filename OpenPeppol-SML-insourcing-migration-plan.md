@@ -3,8 +3,8 @@
 > **[OpenPeppol SML insourcing](#OpenPeppol-SML-insourcing)**<br>
 > **[Migration Plan Review](#Migration-Plan-Review)**<br>
 > **[Migration Plan for AP](#Migration-Plan-for-AP)**<br>
-> **[Access Point (AP) Obligations](#Access-Point-(AP)-Obligations)**<br>
-> **[For Oxalis-NG (Oxalis) Users](#For-Oxalis-NG-(Oxalis)-Users)**<br>
+> **[Access Point Obligations](#Access-Point-Obligations)**<br>
+> **[For Oxalis-NG Users](#For-Oxalis-NG-Users)**<br>
 ***
 # OpenPeppol SML insourcing
 OpenPeppol is in the process of insourcing the SML. 
@@ -25,12 +25,12 @@ Direct link to Migration plan Release candidate: https://openpeppol.atlassian.ne
 
 **Mandatory Deadline**: Changes Must in production before 31st May 2026
 
-# Access Point (AP) Obligations
+# Access Point Obligations
 **SML (Production) and T-SML (Test) lookup by APs**
 
 <img width="969" height="613" alt="image" src="https://github.com/user-attachments/assets/f0b69bcd-9cda-4f48-a0e1-e81803db443e" />
 
-# For Oxalis-NG (Oxalis) Users
+# For Oxalis-NG Users
 **NOTE: Please do NOT apply these changes Before T1-AP**
 
 For Oxalis-NG (Oxalis) users, this is straight forward change as only configuration change is required in `oxalis.conf` file
