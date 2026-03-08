@@ -38,7 +38,7 @@ OpenPeppol will issue **Production certificates under DOTL only after a Service 
   * **CSR Based Enrolment:** This method allows for generation of the private key-pair on an **offline** computer where the **private key does not need to leave the offline environment**. Instead, a **Certificate Signing Request (CSR)** is generated from the private key and then **uploaded to the DigiCert portal**.
      * **General guidance to generate PKCS#12 keystore using CSR based Enrolment**. _**Note** that this is example illustration only, please follow general guidance from OpenPeppol when in doubt._
        * **Generate a private key**: `openssl genpkey -algorithm RSA -out private_key.key -aes256`
-       * **Retrieve CSR from from the private key**: `openssl req -new -key private_key.key -out private_key.csr -subj "/C=BE“`
+       * **Retrieve CSR from from the private key**: `openssl req -new -key private_key.key -out private_key.csr -subj "/C=BE"`
        * You can verify CSR with tools like: https://redkestrel.co.uk/tools/decoder or https://ssltools.godaddy.com/views/csrDecoder or https://www.sslchecker.com/csr/decode  
        * **Meanwhile you might have received "enrolment code" via SMS from "OpenPEPPOL" and email from "no-reply@digicert.com" with subject "Certificate enrollment confirmation" containing link.**
        * Follow the link, Authenticate enrollment with "Seat ID" and "Enrollment Code", click next, enter your CSR and click "Submit". A signed certificate in PKCS#7 format is returned (in both **DER** and **PEM** format). **Download** Signed Certificate. 
