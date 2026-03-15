@@ -1,4 +1,7 @@
 ***
+# NOTE: Migration has been postponed. Do not apply the changes until further notice
+
+***
 > ## Table of Contents
 > **[OpenPeppol SML insourcing](#OpenPeppol-SML-insourcing)**<br>
 > **[Migration Plan Review](#Migration-Plan-Review)**<br>
@@ -6,6 +9,7 @@
 > **[Access Point Obligations](#Access-Point-Obligations)**<br>
 > **[For Oxalis-NG Users](#For-Oxalis-NG-Users)**<br>
 ***
+
 # OpenPeppol SML insourcing
 OpenPeppol is in the process of insourcing the SML. 
 This will require a migration of all registrations from the current SML of the European Commission (EC) to the new SML of OpenPeppol.
