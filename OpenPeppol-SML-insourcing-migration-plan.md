@@ -31,7 +31,7 @@ For Oxalis-NG (Oxalis) users, this is straight forward change as only configurat
 `lookup.locator.hostname = participant.sml.prod.tech.peppol.org`
 
 ***
-                                                         OUTDATED INFORMATION BELOW
+                                               OUTDATED INFORMATION BELOW
 ***
 
 ## Migration Plan Review
