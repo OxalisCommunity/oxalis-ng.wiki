@@ -111,8 +111,8 @@ Resolved by `MlsToResolver.resolve()`:
    - YES → continue
    - NO → redirect attempt → fallback
 4. **SMP validation enabled?**
-   - OFF (default) → preserve
-   - ON → check SMP registration
+   - OFF → preserve
+   - ON (default) → check SMP registration
 5. **Registered in SMP for the MLS document type?**
    - YES → preserve the SBDH `MLS_TO`
    - NO → fallback
