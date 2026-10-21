@@ -13,6 +13,7 @@
 > - [MLS_TO and MLS_TYPE Resolution](#mls_to-and-mls_type-resolution)
 >   - [MLS_TO Resolution](#mls_to-resolution)
 >   - [MLS_TYPE Resolution](#mls_type-resolution)
+> - [Default Configuration](#default-configuration)
 > - [Test Scenarios](#test-scenarios)
 > - [Retrieving the Resolved MLS_TO and MLS_TYPE (Inbound)](#retrieving-the-resolved-mls_to-and-mls_type-inbound)
 >   - [Sample Inbound MLS fields code snippet](#sample-inbound-mls-fields-code-snippet)
@@ -52,11 +53,11 @@ OpenPeppol is conducting support sessions and webinars to help Service Providers
 
 **Upcoming webinars**
 
-| Date | Topic |
-|------|-------|
-| **6 October 2026**| **MLS impact on existing APs and SMPs** |
-| 10 November 2026 | MLS Basics |
-| 26 January 2027 | MLS impact on existing APs and SMPs (repeat session) |
+| Date | Topic | Webinar Recording |
+|------|-------|-------------------|
+| 6 October 2026| MLS impact on existing APs and SMPs |https://openpeppol.atlassian.net/wiki/spaces/EDNCC/pages/5661917226/2026.10.06+Webinar+-+MLS+impact+on+existing+APs+and+SMPs |
+| **10 November 2026** | **MLS Basics** | NA |
+| 26 January 2027 | MLS impact on existing APs and SMPs (repeat session) | NA |
 
 ## MLS in the Four-Corner Model
 
@@ -139,6 +140,40 @@ Resolved by `MlsTypeResolver.resolve()`:
 | **DEFAULT APPLIED** | `MlsResolutionPolicy.defaultMlsType` |
 
 > **Key distinction:** `MLS_TYPE` falls back to the configured default.
+
+## Default Configuration
+By default, Oxalis configures the following MLS settings:
+* MLS type: FAILURE_ONLY
+* SMP validation: Enabled (true)
+
+These defaults are defined in MlsConf:
+```
+@Title("MLS")
+public enum MlsConf {
+
+   @Path("peppol.mls.type.default")
+   @DefaultValue("FAILURE_ONLY")
+   TYPE_DEFAULT,
+
+   @Path("peppol.mls.smp.validation.enabled")
+   @DefaultValue("true")
+   SMP_VALIDATION_ENABLED
+}
+```
+### Overriding the Default Configuration
+To override these defaults, specify the following properties in `oxalis.conf`:
+```
+peppol.mls.smp.validation.enabled = false
+peppol.mls.type.default = ALWAYS_SEND
+```
+With this configuration:
+* SMP validation of MLS_TO is disabled.
+* MLS messages are configured to be sent for all applicable response outcomes, subject to the MLS processing rules.
+
+### Important: OpenPeppol MLS_TYPE Default
+OpenPeppol's MLS specification defines FAILURE_ONLY as the default MLS_TYPE behaviour when the MLS_TYPE element is absent from the SBDH, as specified by the applicable Peppol Network Policy. Under this behaviour, an MLS response is sent only when the processing or delivery outcome is unsuccessful.
+
+**Recommendation**: Retain FAILURE_ONLY as the default configuration to align with OpenPeppol's default MLS behavior. _Reassess this configuration Only when OpenPeppol changes the applicable Network Policy or MLS specification._
 
 ## Test Scenarios
 
