@@ -11,12 +11,22 @@
 
 ***
 
-## Configurations introduced in Oxalis-NG 1
+## Configurations introduced in Oxalis-NG 1.x
+### Configurations introduced in Oxalis-NG 1.5
+Optional configuration parameters:
+```
+peppol.mls.type.default=FAILURE_ONLY
+peppol.mls.smp.validation.enabled=true
+```
+
+### Configurations introduced in Oxalis-NG 1.0
+Optional configuration parameters:
 ```
 access.point.isReceiverCheckEnabled=false
 my.access.point.url="http://api.example.com/oxalis-ng/as4"
 access.point.name="YOUR_AP_NAME_HERE"
 access.point.logo="YOUR_AP_LOGO_HTTPS_URL_HERE"
+lookup.locator.class=network.oxalis.vefa.peppol.lookup.locator.BdxlLocator
 ```
 
 ## Configurations introduced in Oxalis 7
