@@ -56,8 +56,8 @@ OpenPeppol is conducting support sessions and webinars to help Service Providers
 | Date | Topic | Webinar Recording |
 |------|-------|-------------------|
 | 6 October 2026| MLS impact on existing APs and SMPs |https://openpeppol.atlassian.net/wiki/spaces/EDNCC/pages/5661917226/2026.10.06+Webinar+-+MLS+impact+on+existing+APs+and+SMPs |
-| **10 November 2026** | **MLS Basics** | NA |
-| 26 January 2027 | MLS impact on existing APs and SMPs (repeat session) | NA |
+| 10 November 2026 | MLS Basics | https://openpeppol.atlassian.net/wiki/spaces/EDNCC/pages/5766447110/2026.11.10+Webinar+-+MLS+Basics |
+| **26 January 2027** | **MLS impact on existing APs and SMPs (repeat session)** | NA |
 
 ## MLS in the Four-Corner Model
 
